@@ -1,2 +1,19 @@
 # -----
-A sorting algorithm visualization project that demonstrates how Insertion Sort, Bubble Sort, and Selection Sort organize a sequence of numbers step by step through an interactive visual interface.
+# 经典排序算法动态可视化对比演示器
+## 项目简介
+本项目使用 Python + Tkinter 实现冒泡、选择、插入排序动态可视化界面，直观展示排序过程，作为小组研讨作业。
+## 成员分工
+- 齐敏含：组长，UI界面构建、代码集成合并、编写项目需求文档
+- 马乾凯：协调开发、建立仓库、插入排序模块开发
+- 张可馨：冒泡排序模块开发
+- 闫璐铭：选择排序模块开发
+- 于筱熙：程序测试、课堂演示
+## 文件说明
+- `main_gui.py`：可视化主界面
+- `bubble_sort.py`：冒泡排序
+- `selection_sort.py`：选择排序
+- `insertion_sort.py`：插入排序
+- `Project_Requirements_and_Design.md`：项目需求与设计文档
+- `images/`：存放演示截图
+## 提交说明
+每位成员完成自己负责的模块后上传，不要随意修改他人代码，出现冲突及时在群里沟通。
